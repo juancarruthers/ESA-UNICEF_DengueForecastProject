@@ -2,3 +2,10 @@ __pycache__
 .ipynb_checkpoints
 .DS_Store
 .vscode
+.venv/
+*.pyc
+*.pyo
+*.pyd
+code/metrics/Brazil
+code/saved_models/Brazil
+data/
